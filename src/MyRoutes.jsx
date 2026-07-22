@@ -7,6 +7,12 @@ import RevisionLayout from './components/layouts/RevisionLayout'
 import PageNotFound from './pages/PageNotFound'
 import Layout from './components/layouts/Layout'
 import Homepage from './pages/Homepage'
+import Counter from './hooks/Counter'
+import Classroom from './pages/Classroom'
+import DataFetch from './hooks/DataFetch'
+import Post from './hooks/Post'
+import ReduxCounter from './pages/ReduxCounter'
+import ReduxPersons from './pages/ReduxPersons'
 
 const MyRoutes = () => {
     return (
@@ -23,7 +29,18 @@ const MyRoutes = () => {
                     <Route path='/revision' element={<RevisionLayout />}>
                         <Route path='topic1' element={<LetConstVar />} />
                         <Route index element={<First />} />
+
                     </Route>
+                    <Route path='counter' element={<Counter />} />
+                    <Route path='class' element={<Classroom />} />
+                    <Route path='posts' element={<DataFetch />} />
+
+                    <Route path='/post/:id' element={<Post />} />
+
+<Route path='reduxcounter' element = {<ReduxCounter/>} />
+<Route path='person' element = {<ReduxPersons/>} />
+
+                    {/* <Route path='/post/*' element={<PageNotFound />} /> */}
 
                     <Route path='*' element={<PageNotFound />} />
 
